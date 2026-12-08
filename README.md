@@ -105,8 +105,11 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
 ### `> Telemetry`
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=hexcess&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E1251B&icon_color=E1251B&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hexcess&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E1251B&text_color=C9D1D9" alt="Top Languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hexcess&theme=github_dark" alt="GitHub Profile Summary" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://ghchart.rshah.org/E1251B/hexcess" alt="Contribution Graph" />
 </div>
 
 <br/>
