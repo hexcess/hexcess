@@ -105,7 +105,7 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
 ### `> Telemetry`
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hexcess&background=0D1117&border=0D1117&stroke=E1251B&ring=E1251B&fire=E1251B&currStreakNum=E1251B&sideNums=E1251B&currStreakLabel=E1251B&sideLabels=C9D1D9&dates=C9D1D9" alt="GitHub Streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hexcess&theme=github_dark" alt="GitHub Profile Summary" />
 </div>
 
 <br/>
