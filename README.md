@@ -108,10 +108,6 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hexcess&theme=github_dark" alt="GitHub Profile Summary" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/E1251B/hexcess" alt="Contribution Graph" />
-</div>
-
 <br/>
 
 <div align="center">
