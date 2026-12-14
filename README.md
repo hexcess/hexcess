@@ -95,9 +95,6 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
 ### `> Current Work`
 
 * 🧱 **[Blackwall](https://github.com/Blackwall-xs)** - experimental Xbox Series X|S (GDK) title runner for Windows x64: PE loader, XMem, `d3d12_xs` to PC D3D12, RDNA2 to DXIL. C++20 / CMake, GPL-3.0-or-later.
-    * [`blackwall-core`](https://github.com/Blackwall-xs/blackwall-core) - the runner
-    * [`blackwall-plan-tasks`](https://github.com/Blackwall-xs/blackwall-plan-tasks) - roadmap, ADRs, PR classes and delivery rules
-    * [`blackwall-site`](https://github.com/Blackwall-xs/blackwall-site) - project site: status, gates and the technical overview
 
 ---
 
