@@ -67,7 +67,7 @@ const en: Content = {
   contactHeading: 'contact',
   contact: [
     'Public work: <a href="https://github.com/Blackwall-xs">github.com/Blackwall-xs</a> - an experimental Xbox Series X|S (GDK) title runner for Windows x64.',
-    'Everything else lives at <a href="https://github.com/hexcess">github.com/hexcess</a>; personal tooling stays private.',
+    'Everything else lives at <a href="https://github.com/hexcess">github.com/hexcess</a>.',
   ],
   footerQuote: '"Wake up, samurai. We have a binary to reverse."',
   footerNote: 'hexcess.github.io/hexcess',
@@ -115,7 +115,7 @@ const pt: Content = {
   contactHeading: 'contacto',
   contact: [
     'Trabalho público: <a href="https://github.com/Blackwall-xs">github.com/Blackwall-xs</a> - um title runner experimental para Xbox Series X|S (GDK) em Windows x64.',
-    'Todo o resto vive em <a href="https://github.com/hexcess">github.com/hexcess</a>; as ferramentas pessoais ficam privadas.',
+    'Todo o resto vive em <a href="https://github.com/hexcess">github.com/hexcess</a>.',
   ],
   footerQuote: '"Wake up, samurai. We have a binary to reverse."',
   footerNote: 'hexcess.github.io/hexcess',
