@@ -96,7 +96,7 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
 
 ```text
 [STATUS] In the lab: reversing, recompiling, and building tooling.
-[REPOS]  Work lives in private repositories. Public drops incoming.
+[REPOS]  Blackwall is public: github.com/Blackwall-xs. Personal tooling stays private.
 [MODE]   Everything is open source if you can read assembly.
 ```
 
