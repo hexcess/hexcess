@@ -96,6 +96,12 @@ The rest of the time is game systems, homelab infrastructure, and defensive tool
 
 * 🧱 **[Blackwall](https://github.com/Blackwall-xs)** - experimental Xbox Series X|S (GDK) title runner for Windows x64: PE loader, XMem, `d3d12_xs` to PC D3D12, RDNA2 to DXIL. C++20 / CMake, GPL-3.0-or-later.
 
+<p>
+  <a href="https://discord.gg/eeuYhcP3av">
+    <img src="https://img.shields.io/badge/Discord-Blackwall-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Blackwall Discord" />
+  </a>
+</p>
+
 ---
 
 ### `> Current Status`
